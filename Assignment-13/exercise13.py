@@ -35,10 +35,10 @@ if a=="HananeSeidy" :
 
     else:
         print("Wrrong!")
-        exit()
+        
 else:
     print("Wrrong!")
-    exit()
+    
     
 
    
